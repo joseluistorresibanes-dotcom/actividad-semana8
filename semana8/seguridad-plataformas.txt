@@ -1,0 +1,10 @@
+Mantener el software actualizado.
+Usar contraseñas fuertes y únicas.
+Realizar copias de seguridad periódicas.
+Evitar abrir enlaces o archivos sospechosos.
+Activar la autenticación en dos pasos cuando sea posible.
+No exponer datos personales.
+Proteger credenciales.
+Usar conexiones seguras.
+Registrar accesos.
+Limitar acceso a información sensible.
